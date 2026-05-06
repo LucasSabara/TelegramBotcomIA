@@ -21,3 +21,7 @@ GEMINI_API_KEY=sua_chave_aqui
 
 ▶️ Como rodar
 node seuarquivo.js
+LINKS DE DOCUMENTAÇÕES:
+https://ai.google.dev/gemini-api/docs?hl=pt-br
+https://www.npmjs.com/package/node-telegram-bot-api
+https://core.telegram.org/bots
